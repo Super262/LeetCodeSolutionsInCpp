@@ -6,7 +6,7 @@
 #define LEETCODESOLUTIONSINCPP_PROBLEM1353_H
 
 #include <vector>
-#include <cstring>
+#include <algorithm>
 
 using namespace std;
 
