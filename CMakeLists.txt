@@ -12,4 +12,5 @@ add_executable(LeetCodeSolutionsInCpp main.cpp Problem0012.h Problem0043.h Probl
     Problem2589.h
     Problem1353.h
     Problem1546.h
-    Problem2472.h)
+    Problem2472.h
+    Problem1520.h)
